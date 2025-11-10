@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // @ts-expect-error turbo option not in NextConfig type but works at runtime
+  turbo: false,
 };
 
 export default nextConfig;
